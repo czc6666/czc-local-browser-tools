@@ -1,10 +1,10 @@
 # CZC Local Browser Tools — Privacy-First Client-Side Utility Suite
 
-A curated suite of **16 browser-local Image, PDF, Shipping Label, and Developer utilities** — engineered so every file stays strictly on your own device.
+A curated suite of **19 browser-local Image, PDF, Shipping Label, and Developer/Data utilities** — engineered so every file stays strictly on your own device.
 
 - **Live Web Suite (EN)**: [https://czcai.cc/tools/](https://czcai.cc/tools/)
 - **Live Web Suite (中文)**: [https://czcai.cc/tools/zh/](https://czcai.cc/tools/zh/)
-- **Featured New Tool — PDF to 4×6 Shipping Label Cropper**: [https://czcai.cc/tools/en/pdf-to-4x6-label/](https://czcai.cc/tools/en/pdf-to-4x6-label/)
+- **Featured Tools**: [PDF to 4×6 Shipping Label Cropper](https://czcai.cc/tools/en/pdf-to-4x6-label/) · [PDF to Booklet](https://czcai.cc/tools/en/pdf-to-booklet/) · [PDF Poster Splitter](https://czcai.cc/tools/en/pdf-poster-splitter/) · [CSV to QBO Converter](https://czcai.cc/tools/en/csv-to-qbo/)
 - **Interactive Hugging Face Space Demos**:
   - [pdf-to-4x6-shipping-label-cropper](https://huggingface.co/spaces/iamczc/pdf-to-4x6-shipping-label-cropper)
   - [browser-image-cropper-studio](https://huggingface.co/spaces/iamczc/browser-image-cropper-studio)
@@ -18,7 +18,7 @@ Most online PDF, shipping label, and image utilities upload sensitive user docum
 
 ---
 
-## Tool Index & Local Engines (16 Tools)
+## Tool Index & Local Engines (19 Tools)
 
 ### Image Tools (8)
 | Tool | Key Capabilities | Local Engine | Live Link |
@@ -32,18 +32,21 @@ Most online PDF, shipping label, and image utilities upload sensitive user docum
 | **HEIC Converter** | iPhone `.heic` / `.heif` local decoding to JPG / PNG / WebP | Local HEIC decoder | [Open](https://czcai.cc/tools/en/heic-converter/) |
 | **EXIF Metadata Remover** | 3-tier privacy risk scan (GPS / Device / Camera) + verified 0-EXIF ZIP | Binary parser + Canvas | [Open](https://czcai.cc/tools/en/exif-remover/) |
 
-### PDF & Shipping Label Tools (5)
+### PDF & Shipping Label Tools (7)
 | Tool | Key Capabilities | Local Engine | Live Link |
 | :--- | :--- | :--- | :--- |
 | **PDF to 4×6 Shipping Label Cropper** | Crop 8.5×11 / A4 USPS, eBay, Etsy, Poshmark, UPS & FedEx labels to exact 4×6 in (`288×432 pt`) thermal PDFs, auto-rotate 90°, multi-page batch, vector barcode output | `pdf-lib` + `pdf.js` | [Open](https://czcai.cc/tools/en/pdf-to-4x6-label/) |
+| **PDF to Booklet** | Saddle-stitch 2-up booklet imposition (4-page signatures, duplex flip presets, A4/Letter print-ready PDF) | `pdf-lib` + `pdf.js` | [Open](https://czcai.cc/tools/en/pdf-to-booklet/) |
+| **PDF Poster Splitter** | Split large PDFs or blueprints into multi-page printable poster tiles (2×2 up to 5×5) with overlap & cut marks | `pdf-lib` + `pdf.js` | [Open](https://czcai.cc/tools/en/pdf-poster-splitter/) |
 | **PDF Watermark** | Text/Logo seal, 9-grid + drag positioning, brick tiling, page ranges | `pdf-lib` + `pdf.js` | [Open](https://czcai.cc/tools/en/pdf-watermark/) |
 | **PDF Merge & Split** | Multi-file append queue, per-file page sub-ranges, 3 split modes + ZIP | `pdf-lib` + `JSZip` | [Open](https://czcai.cc/tools/en/pdf-merge/) |
 | **PDF Rotate** | Per-page independent 90° rotation + batch duplex even-page 180° | `pdf-lib` + `pdf.js` | [Open](https://czcai.cc/tools/en/pdf-rotate/) |
 | **Image to PDF** | Drag-sort, per-image rotate, Contain vs Cover crop, A4/Letter margins | `pdf-lib` | [Open](https://czcai.cc/tools/en/image-to-pdf/) |
 
-### Developer Tools (3)
+### Developer & Data Tools (4)
 | Tool | Key Capabilities | Live Link |
 | :--- | :--- | :--- |
+| **CSV to QBO Converter** | Convert bank & credit card CSV statements into QuickBooks Desktop `.qbo` Web Connect files locally | [Open](https://czcai.cc/tools/en/csv-to-qbo/) |
 | **JSON Formatter** | Code/Tree view toggle, click-to-copy JSONPath, Escape/Unescape, error line highlight | [Open](https://czcai.cc/tools/en/json-formatter/) |
 | **Text Diff** | Ignore-case, Changes-Only context folding, prev/next hunk nav, Unified `.diff` export | [Open](https://czcai.cc/tools/en/text-diff/) |
 | **QR Code Generator** | Center logo upload (auto-H ECC), Square/Rounded/Dots SVG & PNG, vCard | [Open](https://czcai.cc/tools/en/qr-generator/) |
@@ -52,10 +55,10 @@ Most online PDF, shipping label, and image utilities upload sensitive user docum
 
 ## Companion Browser Studios
 
-- **SeatCard Studio** — Free printable wedding & classroom seating charts (18×24 PDF), batch table numbers (1–60), and 8-up folded place cards:
-  - [Wedding & Event Seating Chart Maker](https://czcai.cc/seating-chart-maker/) · [Table Number Maker](https://czcai.cc/table-number-maker/) · [Place Card Maker](https://czcai.cc/place-card-maker/) · [Classroom Seating Chart](https://czcai.cc/classroom-seating-chart/)
-- **CraftChart Studio** — Free browser-based stained glass pattern maker from photos with numbered pieces, copper foil / lead came line control, and printable / layered SVG export:
-  - [https://v2.craftchartstudio.com/](https://v2.craftchartstudio.com/)
+- **SeatCard Studio** — Free printable wedding & classroom seating charts (18×24 PDF), batch table numbers (1–60), 8-up folded place cards, and table tent cards:
+  - [Wedding & Event Seating Chart Maker](https://czcai.cc/seating-chart-maker/) · [Table Number Maker](https://czcai.cc/table-number-maker/) · [Place Card Maker](https://czcai.cc/place-card-maker/) · [Table Tent Card Maker](https://czcai.cc/tent-card-maker/) · [Classroom Seating Chart](https://czcai.cc/classroom-seating-chart/)
+- **CraftChart Studio** — Free browser-local craft pattern studio with printable PDF & SVG export (stained glass, crochet, quilt, and photo-to-stencil):
+  - [Stained Glass Pattern Maker](https://czcai.cc/craft/) · [Crochet Pattern Maker](https://czcai.cc/craft/crochet-pattern-maker/) · [Quilt Pattern Maker](https://czcai.cc/craft/quilt-pattern-maker/) · [Photo to Stencil](https://czcai.cc/craft/photo-to-stencil/)
 
 ---
 
